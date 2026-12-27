@@ -219,8 +219,8 @@
       "الأنظمة: Windows وLinux والسحابة والعتاد\nالأمن: الاختراق الأخلاقي وHydra وHCIA-Security\nالبرمجة: Python وJava وJavaScript وHTML وCSS وPHP وMySQL\nالبيانات: Power BI وExcel",
     ],
     focus: [
-      "AI applications on models such as Claude and GPT\nFull-stack web with a smart assistant or search\nTechnical support for hardware, Windows and printers",
-      "تطبيقات ذكاء اصطناعي على نماذج مثل Claude وGPT\nتطوير ويب متكامل بداخله مساعد أو بحث ذكي\nالدعم الفني للأجهزة وWindows والطابعات",
+     "Technical support for hardware, Windows and printers\nAI applications on models such as Claude and GPT\nFull-stack web with a smart assistant or search",
+      "الدعم الفني للأجهزة وWindows والطابعات\nتطبيقات ذكاء اصطناعي على نماذج مثل Claude وGPT\nتطوير ويب متكامل بداخله مساعد أو بحث ذكي",
     ],
     contact: [
       "info.saja.it@gmail.com\nlinkedin.com/in/SajaMohammedIT\ngithub.com/Saja880",

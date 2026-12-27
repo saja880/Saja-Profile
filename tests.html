@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اختبارات الموقع</title>
+  <style>
+    body { max-width: 800px; margin: 0 auto; padding: 24px 16px; background: #061a21; color: #f0fbf8; font: 17px/1.8 "Segoe UI", Tahoma, sans-serif; }
+    #summary { font-size: 24px; font-weight: 700; }
+    #results { padding: 0; list-style: none; }
+    #results li { margin-bottom: 8px; padding: 10px 16px; border-radius: 8px; background: #10353e; }
+    .pass strong { color: #6be5d3; }
+    .fail strong { color: #ff9d8a; }
+    .reason { display: block; color: #ffd394; }
+   
+    .box { overflow-x: auto; }
+    iframe { height: 500px; border: 0; background: #fff; }
+  </style>
+</head>
+<body>
+  <h1>اختبارات الموقع</h1>
+  <p id="summary" role="status">جارٍ الاختبار...</p>
+  <ul id="results"></ul>
+  <div class="box"><iframe id="site" title="الموقع أثناء الاختبار"></iframe></div>
+  <script src="tests.js"></script>
+</body>
+</html>

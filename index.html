@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Saja Mohammed Kariri</title>
+    <meta
+      name="claude:search"
+      content="Bilingual Arabic and English profile and portfolio website of Saja Mohammed Kariri, an information technology graduate. Opens on an illustrated Riyadh skyline at night whose windows and stars are digital bits, in deep teal with warm sand. Covers AI applications and technical support, projects, experience, certifications, skills with a small working terminal, and contact links. Also: CV site, resume page, online portfolio."
+    />
+    <meta
+      name="description"
+      content="Saja Mohammed Kariri, IT graduate in Riyadh: systems and infrastructure, cybersecurity, software and AI."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script>
+      {
+        let l;
+        try {
+          l = localStorage.getItem("lang");
+        } catch {}
+        if (l !== "ar" && l !== "en")
+          l = /^ar/i.test(navigator.language) ? "ar" : "en";
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+      }
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bar">
+      <div class="in">
+        <nav aria-label="Sections">
+          <a href="#projects"
+            ><span class="en">Projects</span><span class="ar">المشاريع</span></a
+          ><a href="#experience"
+            ><span class="en">Experience</span><span class="ar">الخبرة</span></a
+          ><a href="#certifications"
+            ><span class="en">Certificates</span
+            ><span class="ar">الشهادات</span></a
+          ><a href="#skills"
+            ><span class="en">Skills</span><span class="ar">المهارات</span></a
+          ><a href="#contact"
+            ><span class="en">Contact</span><span class="ar">التواصل</span></a
+          >
+        </nav>
+        <button id="lang" type="button">
+          <span class="en" lang="ar"
+            ><span class="full">العربية</span><span class="short">ع</span></span
+          ><span class="ar" lang="en"
+            ><span class="full">English</span
+            ><span class="short">EN</span></span
+          >
+        </button>
+      </div>
+    </div>
+
+    <header>
+      <svg id="bits" aria-hidden="true"></svg>
+      <svg
+        id="city"
+        viewBox="0 0 1440 520"
+        preserveAspectRatio="xMidYMax slice"
+        aria-hidden="true"
+      ></svg>
+      <div class="in hero">
+        <h1>
+          <span class="en">Saja Mohammed Kariri</span
+          ><span class="ar" lang="ar">سجى محمد كريري</span>
+        </h1>
+        <div>
+          <p class="en">
+            I'm an information technology graduate in Riyadh, with a foundation
+            in systems, cybersecurity and software. I'm now focusing on AI
+            applications, full-stack web development and technical support.
+          </p>
+          <p class="ar" lang="ar">
+            خريجة تقنية معلومات من الرياض، بأساس في الأنظمة والأمن السيبراني
+            والبرمجيات. أركّز حاليًا على تطبيقات الذكاء الاصطناعي وتطوير الويب
+            المتكامل والدعم الفني.
+          </p>
+          <div class="row">
+            <a class="btn" href="#projects"
+              ><span class="en">See my projects</span
+              ><span class="ar">عرض المشاريع</span></a
+            ><a class="btn b2" href="#contact"
+              ><span class="en">Contact me</span
+              ><span class="ar">تواصل معي</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band alt" id="focus">
+        <div class="in">
+          <h2>
+            <span class="en">What I'm focusing on now</span
+            ><span class="ar">اهتماماتي الحالية</span>
+          </h2>
+          <div class="aim">
+            <div>
+              <h3>
+                <span class="en">AI applications</span
+                ><span class="ar">تطبيقات الذكاء الاصطناعي</span>
+              </h3>
+              <p class="en">
+                Working toward an AI engineer role: building applications on
+                ready models such as Claude and GPT, and connecting them to a
+                company's own data.
+              </p>
+              <p class="ar" lang="ar">
+                أتجه إلى العمل مهندسة تطبيقات ذكاء اصطناعي: بناء تطبيقات على
+                نماذج جاهزة مثل Claude وGPT، وربطها ببيانات الشركة.
+              </p>
+              <ol class="flow">
+                <li>
+                  <span class="en">Company data</span
+                  ><span class="ar">بيانات الشركة</span>
+                </li>
+                <li>
+                  <span class="en">AI model</span
+                  ><span class="ar">نموذج ذكي</span>
+                </li>
+                <li>
+                  <span class="en">Useful app</span
+                  ><span class="ar">تطبيق مفيد</span>
+                </li>
+              </ol>
+            </div>
+            <div>
+              <h3>
+                <span class="en">Full-stack web with AI</span
+                ><span class="ar">تطوير ويب متكامل مع الذكاء الاصطناعي</span>
+              </h3>
+              <p class="en">
+                Developing both the interface and the backend of web
+                applications, with a smart assistant or smart search built in.
+              </p>
+              <p class="ar" lang="ar">
+                تطوير واجهات تطبيقات الويب وخلفياتها، وبداخلها مساعد ذكي أو بحث
+                ذكي.
+              </p>
+              <ol class="flow">
+                <li>
+                  <span class="en">Interface</span
+                  ><span class="ar">الواجهة</span>
+                </li>
+                <li>
+                  <span class="en">Backend</span><span class="ar">الخلفية</span>
+                </li>
+                <li>
+                  <span class="en">Smart assistant</span
+                  ><span class="ar">مساعد ذكي</span>
+                </li>
+              </ol>
+            </div>
+            <div>
+              <h3>
+                <span class="en">Technical support</span
+                ><span class="ar">الدعم الفني</span>
+              </h3>
+              <p class="en">
+                Building on my training at Jazan Port: solving hardware, Windows
+                and printer problems, and helping people get back to work
+                quickly.
+              </p>
+              <p class="ar" lang="ar">
+                امتداد لتدريبي في ميناء جازان: حل مشكلات الأجهزة وWindows
+                والطابعات، ومساعدة المستخدمين على العودة إلى عملهم بسرعة.
+              </p>
+              <ol class="flow">
+                <li>
+                  <span class="en">Report</span><span class="ar">بلاغ</span>
+                </li>
+                <li>
+                  <span class="en">Diagnosis</span><span class="ar">تشخيص</span>
+                </li>
+                <li>
+                  <span class="en">Solution</span><span class="ar">حل</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="band" id="projects">
+        <div class="in">
+          <h2>
+            <span class="en">Projects</span><span class="ar">المشاريع</span>
+          </h2>
+          <article class="job">
+            <svg
+              viewBox="0 0 480 300"
+              preserveAspectRatio="xMidYMid slice"
+              aria-hidden="true"
+            >
+              <path fill="#148a90" d="M0 0H480V300H0Z" />
+              <path
+                fill="#0c626b"
+                d="M0 230H120V200H240V170H360V140H480V300H0Z"
+              />
+              <path
+                d="M60 218H180V188H300V158H410"
+                fill="none"
+                stroke="#fff"
+                stroke-width="7"
+                stroke-dasharray="1 17"
+                stroke-linecap="round"
+              />
+              <g fill="#ffd394">
+                <path d="M44 202H76V230H44Z" />
+                <path d="M164 172H196V200H164Z" />
+                <path d="M284 142H316V170H284Z" />
+              </g>
+              <path d="M412 140V58" stroke="#fff" stroke-width="7" />
+              <path d="M415 60H462V94H415Z" fill="#ffd394" />
+              <rect
+                x="42"
+                y="34"
+                width="196"
+                height="106"
+                rx="8"
+                fill="#062028"
+              />
+              <path
+                d="M92 64L68 86L92 108M188 64L212 86L188 108M154 58L126 114"
+                fill="none"
+                stroke="#fff"
+                stroke-width="9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <div>
+              <h3>
+                <span class="en">Code Adventure Platform</span
+                ><span class="ar">منصة Code Adventure</span>
+              </h3>
+              <p class="en">
+                My graduation project: a full-stack educational platform that
+                teaches programming to beginners through interactive games and
+                learning paths. I applied object-oriented programming, database
+                design, debugging and testing, and connected the MySQL database
+                to the site using AI-assisted development tools.
+              </p>
+              <p class="ar" lang="ar">
+                مشروع تخرجي: منصة تعليمية متكاملة تعلّم البرمجة للمبتدئين عبر
+                ألعاب تفاعلية ومسارات تعلّم. طبّقتُ فيها البرمجة كائنية التوجه
+                وتصميم قواعد البيانات واكتشاف الأخطاء والاختبار، وربطتُ قاعدة
+                بيانات MySQL بالموقع باستخدام أدوات تطوير مدعومة بالذكاء
+                الاصطناعي.
+              </p>
+              <p class="with">HTML, CSS, JavaScript, Bootstrap, PHP, MySQL</p>
+              <a href="https://saja880.github.io/MyWebsite/"
+                ><span class="en">Open Code Adventure</span
+                ><span class="ar">فتح المنصة</span></a
+              >
+            </div>
+          </article>
+          <article class="job">
+            <svg viewBox="0 0 480 300" aria-hidden="true">
+              <path fill="#0f4a55" d="M0 0H480V300H0Z" />
+              <path d="M96 256H400V60L480 140V300H140Z" fill="#0a343d" />
+              <rect
+                x="80"
+                y="44"
+                width="320"
+                height="212"
+                rx="10"
+                fill="#f0fbf8"
+              />
+              <path
+                d="M80 54a10 10 0 0 1 10-10H390a10 10 0 0 1 10 10V74H80Z"
+                fill="#148a90"
+              />
+              <rect
+                x="112"
+                y="102"
+                width="180"
+                height="38"
+                rx="4"
+                fill="#d3ece8"
+              />
+              <rect
+                x="112"
+                y="154"
+                width="180"
+                height="38"
+                rx="4"
+                fill="#d3ece8"
+              />
+              <path
+                d="M126 121H206"
+                stroke="#5d8a8c"
+                stroke-width="8"
+                stroke-linecap="round"
+              />
+              <path
+                d="M130 173H262"
+                stroke="#062028"
+                stroke-width="12"
+                stroke-linecap="round"
+                stroke-dasharray="0 21"
+              />
+              <rect
+                x="112"
+                y="208"
+                width="92"
+                height="28"
+                rx="4"
+                fill="#148a90"
+              />
+              <path
+                d="M322 146V124a22 22 0 0 1 44 0V146"
+                fill="none"
+                stroke="#062028"
+                stroke-width="10"
+              />
+              <rect
+                x="308"
+                y="144"
+                width="72"
+                height="58"
+                rx="7"
+                fill="#ffb866"
+              />
+              <path
+                d="M344 162V184"
+                stroke="#062028"
+                stroke-width="9"
+                stroke-linecap="round"
+              />
+            </svg>
+            <div>
+              <h3>
+                <span class="en">Password Attack Lab</span
+                ><span class="ar">مختبر هجمات كلمات المرور</span>
+              </h3>
+              <p class="en">
+                An isolated learning lab for brute-force testing. I analysed how
+                the DVWA login form sends requests and reports failure, ran a
+                controlled dictionary attack with Hydra using custom username
+                and password lists, and verified the recovered credentials.
+              </p>
+              <p class="en">
+                I then documented the attack types and the defences against
+                them, including account lockout and two-factor authentication.
+              </p>
+              <p class="ar" lang="ar">
+                مختبر تعليمي معزول لاختبار هجمات التخمين. حلّلتُ طريقة إرسال
+                نموذج الدخول في DVWA للطلبات واستجابته عند الفشل، ثم نفّذتُ هجوم
+                قاموس مضبوطًا بأداة Hydra بقوائم مخصصة، وتحققتُ من البيانات
+                المستخرجة.
+              </p>
+              <p class="ar" lang="ar">
+                بعدها وثّقتُ أنواع الهجمات ووسائل الحماية منها، مثل قفل الحساب
+                والمصادقة الثنائية.
+              </p>
+              <p class="with">Kali Linux, Hydra, DVWA, Apache, MySQL</p>
+              <a
+                href="https://drive.google.com/drive/folders/1b9aU5xCEYZpewpZFwbC2Uj1zMTk0JbqH"
+                ><span class="en">View the lab files</span
+                ><span class="ar">عرض ملفات المختبر</span></a
+              >
+            </div>
+          </article>
+          <article class="job">
+            <svg viewBox="0 0 480 300" aria-hidden="true">
+              <path fill="#7a3f38" d="M0 0H480V300H0Z" />
+              <path
+                d="M150 208C150 262 240 262 240 208M190 208C190 240 330 260 352 196"
+                fill="none"
+                stroke="#ffd394"
+                stroke-width="6"
+              />
+              <rect
+                x="50"
+                y="82"
+                width="230"
+                height="136"
+                rx="8"
+                fill="#148a90"
+              />
+              <rect x="38" y="104" width="46" height="36" fill="#d3ece8" />
+              <rect x="138" y="152" width="112" height="28" fill="#062028" />
+              <path
+                d="M110 92H266M120 208H266"
+                stroke="#062028"
+                stroke-width="8"
+                stroke-dasharray="7 6"
+              />
+              <circle cx="378" cy="160" r="52" fill="#d3ece8" />
+              <circle cx="378" cy="160" r="36" fill="#6f9a9b" />
+              <path
+                d="M350 146H406M346 160H410M350 174H406M364 132V188M378 126V194M392 132V188"
+                stroke="#d3ece8"
+                stroke-width="3"
+              />
+              <path
+                d="M350 88C338 68 362 58 350 36M380 82C368 62 392 52 380 30M410 88C398 68 422 58 410 36"
+                fill="none"
+                stroke="#fff"
+                stroke-width="6"
+                stroke-linecap="round"
+                opacity=".8"
+              />
+              <path d="M204 82V54a16 16 0 0 1 32 0V82Z" fill="#ff6a5c" />
+              <path
+                d="M188 44L176 36M220 24V12M252 44L264 36"
+                stroke="#ffa59b"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+            </svg>
+            <div>
+              <h3>
+                <span class="en">Gas Leakage Detector</span
+                ><span class="ar">كاشف تسرب الغاز</span>
+              </h3>
+              <p class="en">
+                An IoT safety device that senses a gas leak and warns people in
+                real time with an LED and a buzzer. I simulated and validated
+                the design in Wokwi before building it physically.
+              </p>
+              <p class="ar" lang="ar">
+                جهاز سلامة بتقنية إنترنت الأشياء يستشعر تسرب الغاز وينبّه لحظيًا
+                بضوء LED وصافرة. حاكيتُ التصميم وتحققتُ منه في Wokwi قبل تنفيذه
+                فعليًا.
+              </p>
+              <p class="with">Arduino UNO, MQ-2, Wokwi</p>
+              <a
+                href="https://drive.google.com/drive/folders/1cJieUwx1OTWdIgcpdaE82-MqG-f6lGCU"
+                ><span class="en">View the detector files</span
+                ><span class="ar">عرض ملفات المشروع</span></a
+              >
+            </div>
+          </article>
+          <p style="margin-top: 14px">
+            <a
+              class="btn b2"
+              href="https://drive.google.com/drive/folders/1NIK0kANI9n1z95TYurw8vL85_BKzrKmR"
+              ><span class="en">More projects in my portfolio</span
+              ><span class="ar">مشاريع أخرى في معرض أعمالي</span></a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="band alt" id="experience">
+        <div class="in">
+          <h2>
+            <span class="en">Experience and education</span
+            ><span class="ar">الخبرة والتعليم</span>
+          </h2>
+          <div class="exp">
+            <div>
+              <h3>
+                <span class="en">IT Support Co-op Trainee</span
+                ><span class="ar">تدريب تعاوني في الدعم التقني</span>
+              </h3>
+              <p>
+                <span class="en">Jazan Port, Jazan</span
+                ><span class="ar">ميناء جازان، جازان</span>
+              </p>
+              <p class="when">
+                <span class="en">January to April 2026</span
+                ><span class="ar">يناير إلى أبريل 2026</span>
+              </p>
+              <div class="fig">
+                <div>
+                  <b><bdi dir="ltr">30+</bdi></b
+                  ><span class="en">printers set up</span
+                  ><span class="ar">طابعة تمت برمجتها</span>
+                </div>
+                <div>
+                  <b><bdi dir="ltr">10+</bdi></b
+                  ><span class="en"
+                    >laptops formatted with Windows installed</span
+                  ><span class="ar"
+                    >لابتوبات تمت تهيئتها وتثبيت Windows عليها</span
+                  >
+                </div>
+              </div>
+              <a
+                href="https://drive.google.com/file/d/1Tzl9O79NlJaFoZbY3ghhr-ywOaOTYjwE/view"
+                ><span class="en">View training certificate</span
+                ><span class="ar">عرض شهادة التدريب</span></a
+              >
+            </div>
+            <ul id="duties"></ul>
+          </div>
+          <div class="exp">
+            <div>
+              <h3>
+                <span class="en"
+                  >Bachelor's degree in Information Technology</span
+                ><span class="ar">بكالوريوس تقنية المعلومات</span>
+              </h3>
+            </div>
+            <div>
+              <p>
+                <span class="en">Jazan University, Jazan</span
+                ><span class="ar">جامعة جازان، جازان</span>
+              </p>
+              <p class="when">
+                <span class="en">January 2022 to June 2026</span
+                ><span class="ar">يناير 2022 إلى يونيو 2026</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="certifications">
+        <div class="in">
+          <h2>
+            <span class="en">Certifications and membership</span
+            ><span class="ar">الشهادات والعضوية</span>
+          </h2>
+          <div class="cert" id="certs"></div>
+          <div class="member">
+            <div>
+              <h3>
+                <span class="en">Saudi Council of Engineers</span
+                ><span class="ar">الهيئة السعودية للمهندسين</span>
+              </h3>
+              <p class="en">
+                Specialist member, Information Technology. Valid through
+                September 2027.
+              </p>
+              <p class="ar" lang="ar">
+                عضوية بدرجة أخصائي في تقنية المعلومات، سارية حتى سبتمبر 2027.
+              </p>
+            </div>
+            <a
+              class="btn"
+              href="https://drive.google.com/file/d/1FvHT1hKHEOo71_ekMMxzFqpVeIlhx812/view"
+              ><span class="en">View membership</span
+              ><span class="ar">عرض العضوية</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="band alt" id="skills">
+        <div class="in">
+          <h2>
+            <span class="en">Skills</span><span class="ar">المهارات</span>
+          </h2>
+          <div class="sk" id="sk"></div>
+          <div class="term" dir="ltr">
+            <div class="head"><span>saja: ~/profile</span></div>
+            <div
+              id="out"
+              role="log"
+              tabindex="0"
+              aria-label="Terminal output"
+            ></div>
+            <form class="ask" id="ask">
+              <label for="cmd">$</label
+              ><input
+                id="cmd"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                aria-label="Type a command"
+              />
+            </form>
+            <div class="cmds" id="cmds"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band foot" id="contact">
+      <div class="in">
+        <div>
+          <h2>
+            <span class="en">Get in touch</span><span class="ar">للتواصل</span>
+          </h2>
+          <a class="mail" dir="ltr" href="mailto:info.saja.it@gmail.com"
+            >info.saja.it@gmail.com</a
+          ><br /><button class="btn" id="copy" type="button"></button>
+        </div>
+        <dl>
+          <div>
+            <dt>
+              <span class="en">Mobile</span><span class="ar">الجوال</span>
+            </dt>
+            <dd>
+              <a dir="ltr" style="white-space: nowrap" href="tel:+966537077696"
+                >+966 53 707 7696</a
+              >
+            </dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd>
+              <a href="https://linkedin.com/in/SajaMohammedIT"
+                >SajaMohammedIT</a
+              >
+            </dd>
+          </div>
+          <div>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/Saja880">Saja880</a></dd>
+          </div>
+          <div>
+            <dt>
+              <span class="en">Location</span><span class="ar">الموقع</span>
+            </dt>
+            <dd>
+              <span class="en">Riyadh, Saudi Arabia</span
+              ><span class="ar">الرياض، السعودية</span>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <span class="en">Languages</span><span class="ar">اللغات</span>
+            </dt>
+            <dd>
+              <span class="en">Arabic, English</span
+              ><span class="ar">العربية، الإنجليزية</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
